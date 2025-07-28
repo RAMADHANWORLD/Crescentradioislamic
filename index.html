@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crescent Radio - Community Broadcasting</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-broadcast-tower"></i>
+                <h1>Crescent Radio</h1>
+                <span class="tagline">Community Broadcasting</span>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#shows">Shows</a></li>
+                    <li><a href="#schedule">Schedule</a></li>
+                    <li><a href="#community">Community</a></li>
+                    <li><a href="#prayer-times">Prayer Times</a></li>
+                    <li><a href="#heritage">Heritage</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Latest News Banner -->
+    <div class="news-banner">
+        <div class="container">
+            <span class="news-label">Latest:</span>
+            <div class="news-ticker">
+                <span>Current Programming Schedule Available</span>
+                <span>Community Events This Week</span>
+                <span>New Heritage Project Launched</span>
+                <span>Prayer Times Updated for This Month</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2>Your Community Voice</h2>
+                    <p>Broadcasting diverse content, cultural heritage, and community news to bring people together through the power of radio.</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary" id="playBtn">
+                            <i class="fas fa-play" id="playIcon"></i>
+                            Listen Live
+                        </button>
+                        <a href="#shows" class="btn-secondary">Explore Shows</a>
+                    </div>
+                </div>
+                <div class="hero-player">
+                    <div class="player-card">
+                        <div class="player-header">
+                            <div class="live-indicator">
+                                <span class="live-dot"></span>
+                                LIVE
+                            </div>
+                            <div class="player-controls">
+                                <button class="control-btn" id="volumeBtn">
+                                    <i class="fas fa-volume-up"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="now-playing">
+                            <h3>Now Playing</h3>
+                            <p class="track-title">Community Radio Live Stream</p>
+                            <p class="track-artist">Crescent Radio</p>
+                        </div>
+                        <div class="player-visualizer">
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                        </div>
+                        <audio id="radioPlayer" preload="none">
+                            <source src="https://radio.canstream.co.uk:8152/live.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prayer Times Section -->
+    <section id="prayer-times" class="prayer-times">
+        <div class="container">
+            <h2>Daily Prayer Times</h2>
+            <div class="prayer-card">
+                <div class="prayer-header">
+                    <h3>Today's Prayer Times</h3>
+                    <p class="hijri-date">15 Rajab 1446</p>
+                </div>
+                <div class="prayer-grid">
+                    <div class="prayer-item">
+                        <span class="prayer-name">Fajr</span>
+                        <span class="prayer-time">5:30 AM</span>
+                    </div>
+                    <div class="prayer-item">
+                        <span class="prayer-name">Sunrise</span>
+                        <span class="prayer-time">7:15 AM</span>
+                    </div>
+                    <div class="prayer-item">
+                        <span class="prayer-name">Dhuhr</span>
+                        <span class="prayer-time">12:30 PM</span>
+                    </div>
+                    <div class="prayer-item">
+                        <span class="prayer-name">Asr</span>
+                        <span class="prayer-time">3:45 PM</span>
+                    </div>
+                    <div class="prayer-item">
+                        <span class="prayer-name">Maghrib</span>
+                        <span class="prayer-time">6:20 PM</span>
+                    </div>
+                    <div class="prayer-item">
+                        <span class="prayer-name">Isha</span>
+                        <span class="prayer-time">8:00 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shows Section -->
+    <section id="shows" class="shows">
+        <div class="container">
+            <h2>Featured Shows</h2>
+            <div class="shows-grid">
+                <div class="show-card">
+                    <div class="show-image">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <div class="show-content">
+                        <h3>Morning Reflections</h3>
+                        <p>Start your day with spiritual guidance and community news</p>
+                        <div class="show-time">
+                            <i class="fas fa-clock"></i>
+                            <span>6:00 AM - 8:00 AM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card">
+                    <div class="show-image">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="show-content">
+                        <h3>Global News Hour</h3>
+                        <p>International news and current affairs discussion</p>
+                        <div class="show-time">
+                            <i class="fas fa-clock"></i>
+                            <span>9:00 PM - 10:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card">
+                    <div class="show-image">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <div class="show-content">
+                        <h3>Cultural Melodies</h3>
+                        <p>Traditional and contemporary music from around the world</p>
+                        <div class="show-time">
+                            <i class="fas fa-clock"></i>
+                            <span>7:00 PM - 9:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="show-card">
+                    <div class="show-image">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="show-content">
+                        <h3>Community Voices</h3>
+                        <p>Local stories, interviews, and community announcements</p>
+                        <div class="show-time">
+                            <i class="fas fa-clock"></i>
+                            <span>2:00 PM - 4:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <h2>Weekly Schedule</h2>
+            <div class="schedule-table">
+                <div class="schedule-header">
+                    <div class="time-slot">Time</div>
+                    <div class="day">Monday</div>
+                    <div class="day">Tuesday</div>
+                    <div class="day">Wednesday</div>
+                    <div class="day">Thursday</div>
+                    <div class="day">Friday</div>
+                    <div class="day">Saturday</div>
+                    <div class="day">Sunday</div>
+                </div>
+                <div class="schedule-row">
+                    <div class="time-slot">6:00 AM</div>
+                    <div class="program">Morning Reflections</div>
+                    <div class="program">Morning Reflections</div>
+                    <div class="program">Morning Reflections</div>
+                    <div class="program">Morning Reflections</div>
+                    <div class="program">Friday Special</div>
+                    <div class="program">Weekend Talks</div>
+                    <div class="program">Sunday Serenity</div>
+                </div>
+                <div class="schedule-row">
+                    <div class="time-slot">10:00 AM</div>
+                    <div class="program">Community News</div>
+                    <div class="program">Health & Wellness</div>
+                    <div class="program">Educational Hour</div>
+                    <div class="program">Youth Corner</div>
+                    <div class="program">Jummah Preparation</div>
+                    <div class="program">Family Time</div>
+                    <div class="program">Heritage Stories</div>
+                </div>
+                <div class="schedule-row">
+                    <div class="time-slot">2:00 PM</div>
+                    <div class="program">Community Voices</div>
+                    <div class="program">Cultural Exchange</div>
+                    <div class="program">Community Voices</div>
+                    <div class="program">Local Legends</div>
+                    <div class="program">Friday Reflections</div>
+                    <div class="program">Weekend Music</div>
+                    <div class="program">Sunday Stories</div>
+                </div>
+                <div class="schedule-row">
+                    <div class="time-slot">7:00 PM</div>
+                    <div class="program">Cultural Melodies</div>
+                    <div class="program">Cultural Melodies</div>
+                    <div class="program">Cultural Melodies</div>
+                    <div class="program">Cultural Melodies</div>
+                    <div class="program">Evening Prayers</div>
+                    <div class="program">Saturday Special</div>
+                    <div class="program">Sunday Evening</div>
+                </div>
+                <div class="schedule-row">
+                    <div class="time-slot">9:00 PM</div>
+                    <div class="program">Global News Hour</div>
+                    <div class="program">Global News Hour</div>
+                    <div class="program">Global News Hour</div>
+                    <div class="program">Global News Hour</div>
+                    <div class="program">Global News Hour</div>
+                    <div class="program">Weekend Wrap</div>
+                    <div class="program">Week Ahead</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Heritage Projects Section -->
+    <section id="heritage" class="heritage">
+        <div class="container">
+            <h2>Heritage Projects</h2>
+            <div class="heritage-grid">
+                <div class="heritage-card">
+                    <div class="heritage-icon">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Mountain Communities</h3>
+                    <p>Preserving the stories and traditions of mountain communities</p>
+                    <ul>
+                        <li>Oral History Collection</li>
+                        <li>Traditional Music Archive</li>
+                        <li>Migration Stories</li>
+                        <li>Cultural Celebrations</li>
+                    </ul>
+                    <a href="#" class="heritage-link">Explore Project</a>
+                </div>
+                <div class="heritage-card">
+                    <div class="heritage-icon">
+                        <i class="fas fa-ship"></i>
+                    </div>
+                    <h3>Coastal Heritage</h3>
+                    <p>Documenting the rich maritime history and coastal traditions</p>
+                    <ul>
+                        <li>Fishing Community Stories</li>
+                        <li>Maritime Traditions</li>
+                        <li>Coastal Music & Dance</li>
+                        <li>Environmental Changes</li>
+                    </ul>
+                    <a href="#" class="heritage-link">Explore Project</a>
+                </div>
+                <div class="heritage-card">
+                    <div class="heritage-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Rural Traditions</h3>
+                    <p>Celebrating agricultural heritage and rural community life</p>
+                    <ul>
+                        <li>Farming Traditions</li>
+                        <li>Rural Festivals</li>
+                        <li>Agricultural Wisdom</li>
+                        <li>Community Cooperation</li>
+                    </ul>
+                    <a href="#" class="heritage-link">Explore Project</a>
+                </div>
+                <div class="heritage-card">
+                    <div class="heritage-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Community Leaders</h3>
+                    <p>Honoring local leaders who shaped our community</p>
+                    <ul>
+                        <li>Leadership Stories</li>
+                        <li>Community Impact</li>
+                        <li>Legacy Projects</li>
+                        <li>Inspirational Journeys</li>
+                    </ul>
+                    <a href="#" class="heritage-link">Explore Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="community">
+        <div class="container">
+            <div class="community-content">
+                <div class="community-text">
+                    <h2>Get Involved</h2>
+                    <p>Join our vibrant community and be part of something meaningful. Whether you want to host a show, share your story, or support our mission, there's a place for you here.</p>
+                    <div class="involvement-options">
+                        <div class="option">
+                            <i class="fas fa-microphone"></i>
+                            <h3>Host a Show</h3>
+                            <p>Share your passion and expertise with our community. Full training provided.</p>
+                        </div>
+                        <div class="option">
+                            <i class="fas fa-hands-helping"></i>
+                            <h3>Volunteer</h3>
+                            <p>Help behind the scenes with events, technical support, and community outreach.</p>
+                        </div>
+                        <div class="option">
+                            <i class="fas fa-heart"></i>
+                            <h3>Support</h3>
+                            <p>Support our mission through donations or sponsorship opportunities.</p>
+                        </div>
+                    </div>
+                    <div class="contact-info">
+                        <p><strong>Ready to get involved?</strong></p>
+                        <p>Call us at <a href="tel:+1234567890">(123) 456-7890</a> or email <a href="mailto:info@crescentradio.com">info@crescentradio.com</a></p>
+                    </div>
+                </div>
+                <div class="community-news">
+                    <h3>Community News</h3>
+                    <div class="news-feed">
+                        <div class="news-item">
+                            <div class="news-date">Jan 15</div>
+                            <h4>New Community Center Opening</h4>
+                            <p>Local community center opens its doors with various programs and services.</p>
+                        </div>
+                        <div class="news-item">
+                            <div class="news-date">Jan 12</div>
+                            <h4>Cultural Festival Announced</h4>
+                            <p>Annual cultural festival to celebrate diversity and community unity.</p>
+                        </div>
+                        <div class="news-item">
+                            <div class="news-date">Jan 10</div>
+                            <h4>Youth Program Success</h4>
+                            <p>Local youth program shows remarkable success in community engagement.</p>
+                        </div>
+                        <div class="news-item">
+                            <div class="news-date">Jan 8</div>
+                            <h4>Environmental Initiative</h4>
+                            <p>Community launches new environmental conservation project.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Crescent Radio</h2>
+                    <p>Crescent Radio is a community-focused broadcasting station dedicated to serving diverse communities through quality programming, cultural preservation, and meaningful dialogue.</p>
+                    <p>Our mission is to create a platform where voices from all backgrounds can be heard, stories can be shared, and communities can connect across cultural and geographical boundaries.</p>
+                    <div class="mission-values">
+                        <div class="value">
+                            <i class="fas fa-unity"></i>
+                            <h3>Unity</h3>
+                            <p>Bringing communities together through shared experiences and understanding.</p>
+                        </div>
+                        <div class="value">
+                            <i class="fas fa-diversity"></i>
+                            <h3>Diversity</h3>
+                            <p>Celebrating the rich tapestry of cultures and perspectives in our community.</p>
+                        </div>
+                        <div class="value">
+                            <i class="fas fa-quality"></i>
+                            <h3>Quality</h3>
+                            <p>Delivering high-quality content that informs, entertains, and inspires.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Years Broadcasting</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Weekly Shows</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">1000+</div>
+                        <div class="stat-label">Community Members</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Live Broadcasting</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media & Links -->
+    <section class="social-links">
+        <div class="container">
+            <h2>Connect With Us</h2>
+            <div class="social-grid">
+                <a href="#" class="social-card">
+                    <i class="fab fa-facebook"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="#" class="social-card">
+                    <i class="fab fa-youtube"></i>
+                    <span>YouTube</span>
+                </a>
+                <a href="#" class="social-card">
+                    <i class="fab fa-twitter"></i>
+                    <span>Twitter</span>
+                </a>
+                <a href="#" class="social-card">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="#" class="social-card">
+                    <i class="fas fa-podcast"></i>
+                    <span>Podcast</span>
+                </a>
+                <a href="#" class="social-card">
+                    <i class="fas fa-newspaper"></i>
+                    <span>Newsletter</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>(123) 456-7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@crescentradio.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Community Street<br>Radio City, RC 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Office Hours</h3>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Weekend: By Appointment</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-broadcast-tower"></i>
+                        <h3>Crescent Radio</h3>
+                    </div>
+                    <p>Community broadcasting that brings people together through quality programming and cultural celebration.</p>
+                    <div class="charity-info">
+                        <p><strong>Charity Registration:</strong> 123456</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#shows">Shows</a></li>
+                        <li><a href="#schedule">Schedule</a></li>
+                        <li><a href="#heritage">Heritage</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="#">Get Involved</a></li>
+                        <li><a href="#">Volunteer</a></li>
+                        <li><a href="#">Sponsorship</a></li>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">Newsletter</a></li>
+                        <li><a href="#">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Donate</a></li>
+                        <li><a href="#">Policies</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Help</a></li>
+                        <li><a href="#">Technical Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Crescent Radio. All rights reserved. | Powered by Community Spirit</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
